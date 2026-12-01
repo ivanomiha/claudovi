@@ -1,0 +1,9 @@
+1. Izrada početnog zaslona aplikacije – napraviti izgled aplikacije, dodati naslov „Koliko imam slobodnog vremena?” i urediti sučelje da bude jednostavno i pregledno.
+
+2. Dodavanje polja za unos podataka – napraviti četiri polja u koja korisnik upisuje koliko sati dnevno spava, provodi u školi, na izvannastavnim aktivnostima te u učenju i pisanju domaće zadaće.
+
+3. Izrada gumba za izračun – dodati gumb „IZRAČUNAJ” koji će pokrenuti program i koristiti unesene podatke za izračun slobodnog vremena.
+
+4. Programiranje izračuna slobodnog vremena – napisati program koji zbraja sve unesene sate, oduzima ih od 24 te izračunava koliko slobodnog vremena učenik ima dnevno i tjedno.
+
+5. Provjera podataka i ponovni izračun – napraviti provjeru unosa kako korisnik ne bi mogao upisati negativne brojeve ili više od 24 sata ukupno te dodati gumb „PONOVI IZRAČUN” za novi unos podataka.
