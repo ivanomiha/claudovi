@@ -1,0 +1,27 @@
+Aplikacija za izračun slobodnog vremena
+
+1. Cilj projekta 
+	Cilj projekta je izraditi aplikaciju koja pojedincu omogućuje jednostavan i brz izračun količine slobodnog vremena. Aplikacija će korisniku pomoći da bolje organizira svoje vrijeme i dobije jasan pregled vremena koje mu 		preostaje nakon obavljanja svakodnevnih obaveza, kao što su škola, posao, učenje, treninzi i ostale aktivnosti. Korisnik će moći unijeti svoje svakodnevne obaveze i vrijeme koje provodi obavljajući ih, nakon čega će aplikacija 	automatski izračunati koliko mu vremena ostaje na raspolaganju. Na taj će način lakše prepoznati kako raspoređuje svoje vrijeme, koje aktivnosti mu oduzimaju najviše vremena te kada ima dovoljno prostora za odmor, druženje, 	hobije i druge 	aktivnosti. Svrha aplikacije je olakšati svakodnevno planiranje, potaknuti bolje upravljanje vremenom i pomoći korisniku u postizanju kvalitetnije ravnoteže između obaveza i slobodnog vremena.
+
+2. Cilj aplikacije
+	Cilj aplikacije je olakšati planiranje svakodnevnih aktivnosti, omogućiti bolju organizaciju vremena i prikazati koliko vremena korisniku ostaje za odmor, hobije i druge aktivnosti. Osim toga, aplikacija će korisniku omogućiti 	bolji uvid u način na koji raspoređuje svoje vrijeme. Unosom različitih obaveza, poput škole, posla, učenja, treninga i ostalih aktivnosti, korisnik će moći dobiti pregled vremena koje provodi na pojedinim zadacima. Na temelju 	unesenih podataka aplikacija će izračunati preostalo slobodno vrijeme i prikazati rezultate na jednostavan i razumljiv način. Na taj način korisnik će lakše odrediti prioritete, izbjeći lošu raspodjelu vremena te pronaći više 	prostora za aktivnosti koje ga zanimaju. Krajnja svrha aplikacije je učiniti svakodnevnu organizaciju jednostavnijom, preglednijom i učinkovitijom.
+
+3. Uloge članova tima
+	Voditelj projekta: organizira rad tima, raspoređuje zadatke među članovim i prati napredak projekta. Odgovoran je za planiranje aktivnosti, određivanje rokova i brigu o tome da svaki član tima zna svoje zadatke i odgovornosti. 			   Također prati izvršavanje dogovorenih zadataka, provjerava poštuju li se rokovi te pomaže u rješavanju problema koji se mogu pojaviti tijekom izrade projekta. Njegova je uloga osigurati dobru komunikaciju i 			   suradnju među članovima tima kako bi projekt bio uspješno završen.
+
+	Programer: odgovoran je za izradu aplikacije i implementaciju njezinih funkcionalnosti. Njegov zadatak je napisati programski kod, osmisliti način rada aplikacije i osigurati da sve funkcionalnosti rade ispravno. Također 			   izrađuje dijelove aplikacije koji omogućuju korisniku unos svakodnevnih obaveza, izračun slobodnog vremena i prikaz dobivenih rezultata. Tijekom razvoja ispravlja moguće programske pogreške i prilagođava aplikaciju 		   kako bi bila jednostavna za korištenje, pregledna i učinkovita.
+
+	Tester: provjerava ispravnost rada aplikacije i pronalazi moguće pogreške koje se mogu pojaviti tijekom njezina korištenja. Njegov zadatak je isprobati različite funkcionalnosti aplikacije, provjeriti rade li svi dijelovi prema 		očekivanjima te utvrditi postoje li problemi prilikom unosa podataka i izračuna slobodnog vremena. Također provjerava prikazuju li se rezultati točno i jesu li sve funkcionalnosti jednostavne za korištenje. Ako primijeti 		pogreške ili nepravilnosti, obavještava programera kako bi ih mogao ispraviti. Cilj testera je osigurati da aplikacija radi pouzdano, pravilno i bez većih poteškoća za buduće korisnike.
+
+	Dokumentarist: odgovoran je za izradu, uređivanje i održavanje projektne dokumentacije tijekom svih faza projekta. Njegov zadatak je zapisivati važne informacije o projektu, opisivati njegovu svrhu, ciljeve i način rada te 			       dokumentirati zadatke i odgovornosti svakog člana tima. Također prikuplja informacije od ostalih članova tima, uređuje tekstove i brine se o tome da dokumentacija bude jasna, točna i pregledna. Tijekom izrade 		       projekta redovito ažurira dokumentaciju kako bi ona odgovarala stvarnom napretku i promjenama u projektu. Cilj dokumentarista je osigurati da svi važni podaci o projektu budu pravilno zabilježeni i dostupni 			       članovima tima.
+
+4. Funkcionalnosti aplikacije
+	Aplikacija bi trebala omogućiti: - Unos dnevnih obaveza: korisnik će moći unositi svoje svakodnevne obaveze, poput škole, posla, učenja, treninga i drugih aktivnosti. Svaku obavezu moći će zasebno zabilježiti kako bi imao bolji 					   pregled svojih dnevnih aktivnosti.
+
+					 - Unos vremena provedenog na pojedinim aktivnostima: korisnik će moći odrediti koliko vremena provodi na svakoj aktivnosti. Na temelju unesenih podataka aplikacija će moći izračunati ukupno 						   vrijeme koje korisnik troši na svoje obaveze.
+
+					 - Izračun ukupnog slobodnog vremena: aplikacija će automatski izračunati koliko vremena korisniku preostaje nakon što se od ukupnog vremena oduzme vrijeme provedeno na svim unesenim obavezama.
+
+					 - Prikaz rezultata korisniku: nakon obavljenog izračuna aplikacija će prikazati rezultate na jednostavan i pregledan način. Korisnik će moći vidjeti koliko vremena provodi na obavezama, a koliko 					   mu preostaje za odmor, hobije, druženje i druge aktivnosti.
+
+	Navedene funkcionalnosti omogućit će korisniku jednostavnije praćenje dnevnih aktivnosti i bolju organizaciju slobodnog vremena.
